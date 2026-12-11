@@ -53,9 +53,14 @@ Each pair folder has a `README.md` and two reviews (`review-1.md`, `review-2.md`
 Folder: [td2/](td2/) (see `td2/README.md`).  
 Report: [reports/td2.md](reports/td2.md).
 
-## TD3
+## TD3: Quantifying and Deciding
 
-The same repository will be used for TD3. Its work and report will be added after the session.
+For TD3, we reuse the TD1 and TD2 traces with the data of the day (new prices and one more model). No new model call was made. We build the configuration table with two cost columns, choose a configuration for a figure shown to a customer, and make the table and the decision again when `gpt-oss-120b` is withdrawn.
+
+Command, from the repository root: `python3 td3/build_tables.py`.
+
+Folder: [td3/](td3/) (see `td3/README.md`).  
+Report: [reports/td3.md](reports/td3.md).
 
 ## Project Structure
 
