@@ -4,7 +4,7 @@
 **Course:** Trustworthy Generative AI - ESILV  
 **Date:** October 21, 2026  
 **Subgroup:** Subgroup 2  
-**Members:** 
+**Members:** FERHAT Jawed, PONS-BOUREGBA Roman, MAITREHENRY Hugo, SIMON Alvina, HENNOUCHE Yanice, HAMOURI Badis, IMGHI Fatima
 
 ## 1. Objective
 
