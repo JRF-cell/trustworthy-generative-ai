@@ -1,6 +1,6 @@
 # Review of pair A (configuration table) by pair C
 
-**Reviewers (pair C):** _to fill: names of the members of pair C_
+**Reviewers (pair C):** HAMOURI Badis, IMGHI Fatima  
 **Reviewed:** [configuration-table.csv](configuration-table.csv), commit "before review"
 
 ## What we recomputed

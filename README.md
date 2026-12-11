@@ -57,6 +57,16 @@ Report: [reports/td2.md](reports/td2.md).
 
 For TD3, we reuse the TD1 and TD2 traces with the data of the day (new prices and one more model). No new model call was made. We build the configuration table with two cost columns, choose a configuration for a figure shown to a customer, and make the table and the decision again when `gpt-oss-120b` is withdrawn.
 
+The subgroup is split into the same three pairs as in TD2:
+
+| Pair | Step | Members |
+|---|---|---|
+| A | Step 1: costs and configuration table; Step 5: new table | FERHAT Jawed, PONS-BOUREGBA Roman, HENNOUCHE Yanice |
+| B | Step 2: outcomes and decision; Step 5: new decision | MAITREHENRY Hugo, SIMON Alvina |
+| C | Step 3: tipping point, interval, limits; Step 6: figures and evidence | HAMOURI Badis, IMGHI Fatima |
+
+Each pair's work is reviewed by another pair (`td3/review-A.md`, `review-B.md`, `review-C.md`).
+
 Command, from the repository root: `python3 td3/build_tables.py`.
 
 Folder: [td3/](td3/) (see `td3/README.md`).  
@@ -105,7 +115,7 @@ python3 check_access.py | tee ready-for-td1.txt
 
 This command makes five API requests. API keys must never be committed to GitHub.
 
-The commands for running the TD1 experiments and reproducing the results will be documented as the group completes the work.
+The commands that reproduce the results of each TD are in [td1/README.md](td1/README.md), [td2/README.md](td2/README.md) and [td3/README.md](td3/README.md).
 
 ## AI Assistance
 

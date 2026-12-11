@@ -1,6 +1,6 @@
 # Review of pair C (analysis) by pair B
 
-**Reviewers (pair B):** _to fill: names of the members of pair B_
+**Reviewers (pair B):** MAITREHENRY Hugo, SIMON Alvina  
 **Reviewed:** [analysis.md](analysis.md), commit "before review"
 
 ## What we recomputed

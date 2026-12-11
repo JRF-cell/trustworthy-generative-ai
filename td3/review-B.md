@@ -1,6 +1,6 @@
 # Review of pair B (outcomes and decision) by pair A
 
-**Reviewers (pair A):** _to fill: names of the members of pair A_
+**Reviewers (pair A):** FERHAT Jawed, PONS-BOUREGBA Roman, HENNOUCHE Yanice  
 **Reviewed:** [decision.md](decision.md), commit "before review"
 
 ## What we recomputed

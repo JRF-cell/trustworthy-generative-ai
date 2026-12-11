@@ -12,7 +12,7 @@ TD3 puts a cost on each way of answering the 20 questions (one model, a quorum, 
 
 ## 2. Environment and data
 
-- Statement: TD3, pack `2026-12-10-students-6` (final version online).
+- Statement: TD3, final version online (pack `2026-12-11-students-7`).
 - Data of the day, copied as received in `td3/`: [day-prices.csv](../td3/day-prices.csv) (prices of 2026-12-02, two updated), [traces-day-model.csv](../td3/traces-day-model.csv) and its `.jsonl` copy (20 **replayed** lines of `inclusionai/ling-3.0-flash-sante:free`, run of 2026-09-25), [modified-case-en.md](../td3/modified-case-en.md).
 - Our data: the 103 real TD1 traces ([traces-td1.csv](../td1/traces-td1.csv)), the references ([reference-td1.csv](../td1/reference-td1.csv)), `vote_k_sur_n` and the routing rule of TD2.
 - No new network call was made in TD3.
@@ -70,13 +70,11 @@ On the data of the day (observations on 20 questions):
 
 ## 8. Team Contributions
 
-_To complete by the subgroup: the members of each pair and what each one checked._
-
-| Pair | Step | Members |
-|---|---|---|
-| Pair A | Step 1: costs and configuration table; Step 5: new table | to fill |
-| Pair B | Step 2: outcomes and decision; Step 5: new decision | to fill |
-| Pair C | Step 3: tipping point, interval, limits; Step 6: figures and evidence | to fill |
+| Pair | Step | Members | Checked in the cross-review |
+|---|---|---|---|
+| Pair A | Step 1: costs and configuration table; Step 5: new table | FERHAT Jawed, PONS-BOUREGBA Roman, HENNOUCHE Yanice | the decision of pair B: outcomes of line 4, total cost of line 1, errors and abstentions of line 4 ([review-B.md](../td3/review-B.md)) |
+| Pair B | Step 2: outcomes and decision; Step 5: new decision | MAITREHENRY Hugo, SIMON Alvina | the analysis of pair C: tipping point, Wilson intervals, cost at the upper bound ([review-C.md](../td3/review-C.md)) |
+| Pair C | Step 3: tipping point, interval, limits; Step 6: figures and evidence | HAMOURI Badis, IMGHI Fatima | the cost of line 6 of pair A, recomputed by hand from the traces ([review-A.md](../td3/review-A.md)) |
 
 ## 9. Next Steps
 
