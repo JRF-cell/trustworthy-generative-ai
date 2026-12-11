@@ -3,8 +3,8 @@
 
 **Course:** Trustworthy Generative AI - ESILV  
 **Date:** October 21, 2026  
-**Subgroup:** To be added  
-**Members:** To be added
+**Subgroup:** Subgroup 2  
+**Members:** 
 
 ## 1. Objective
 
