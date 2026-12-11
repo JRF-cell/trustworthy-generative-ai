@@ -32,7 +32,7 @@ Our decision uses the wrong answers of line 4: **0 of 20**. With the Wilson inte
 | wrong answers of line 4: 0 of 20 | 0 % | 0 % to 16.1 % |
 | no answer of line 4: 3 of 20 | 15 % | 5.2 % to 36.0 % |
 
-**Decision at the upper bound.** If the real error rate of the quorum is 16.1 %, the cost of its errors is 0.161 x 200 = **32.20 USD per question**. With the abstentions at their upper bound (0.360 x 2 = 0.72 USD), the quorum would cost about 32.92 USD per question plus its calls. This is more than the 20.00020810 USD observed for `gpt-oss-20b` alone.
+**Decision at the upper bound.** If the real error rate of the quorum is 16.1 %, the cost of its errors is 0.161 x 200 = **32.20 USD per question**. With the abstentions at their upper bound too (0.360 x 2 = 0.72 USD), errors and abstentions cost 32.20 + 0.72 = 32.92 USD per question; with the calls (N/A), the total is N/A. The errors alone (32.20 USD) are already more than the 20.00020810 USD observed for `gpt-oss-20b` alone.
 
 So 20 questions are not enough to prove that the quorum makes fewer errors than one model. Our recommendation still holds for two reasons:
 

@@ -198,6 +198,8 @@ def build_line(name, panel, k, withdrawn, per_question):
     if total is None:
         missing = sorted({c["model_requested"] for c in known if c not in costed})
         limits.append(f"total N/A: no dated paid price for {', '.join(missing)}; the known subtotal is not the cost of the configuration")
+        if not costed:
+            limits.append("no call can be costed: the known subtotal 0 is a sum over 0 calls, not a cost of 0")
     if "replay" in natures:
         limits.append("the day model lines are replayed (run of 2026-09-25), not a consumption of the day")
     if network_errors:

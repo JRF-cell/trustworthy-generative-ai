@@ -36,6 +36,7 @@ total cost per question = cost of the calls per question + (wrong / 20) x 200 + 
 |---|---|---|---|---|
 | 1. gpt-oss-20b alone | 0.00020810 | 2/20 x 200 = 20.00 | 0/20 x 2 = 0 | **20.00020810** |
 | 2. gpt-oss-120b alone | 0.00039859 | 0/20 x 200 = 0 | 0/20 x 2 = 0 | **0.00039859** |
+| 3. day model alone | N/A (coverage 0/20: no call can be costed) | 2/20 x 200 = 20.00 | 0/20 x 2 = 0 | **N/A** (errors + abstentions = 20.00) |
 | 4. 2-of-3 quorum of TD2 | N/A (coverage 39/59, known part 0.02754694 / 20 = 0.00137735) | 0/20 x 200 = 0 | 3/20 x 2 = 0.30 | **N/A** (errors + abstentions = 0.30) |
 | 5. 2-of-3 quorum of the day | N/A (coverage 40/60, known part 0.01213372 / 20 = 0.00060669) | 0/20 x 200 = 0 | 0/20 x 2 = 0 | **N/A** (errors + abstentions = 0) |
 | 6. routing rule of TD2 | 0.00024820 | 0/20 x 200 = 0 | 0/20 x 2 = 0 | **0.00024820** |
