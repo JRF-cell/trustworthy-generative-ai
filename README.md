@@ -71,7 +71,9 @@ td2/            README.md
   A-quorum/     Pair A: README.md, review-1.md, review-2.md, vote script and table
   B-consensus/  Pair B: README.md, review-1.md, review-2.md, SQL of case C08 (c08.sql)
   C-routing/    Pair C: README.md, review-1.md, review-2.md, adapted simulator and outputs
-reports/        td1.md, td2.md
+td3/            README.md, files of the day, build_tables.py and its tables, decision, analysis,
+                slides, reviews, modified case, slide 3 sources
+reports/        td1.md, td2.md, td3.md
 ```
 
 ## Setup

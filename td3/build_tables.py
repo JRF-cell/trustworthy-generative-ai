@@ -52,7 +52,7 @@ cases = sorted(references)
 
 # Trace table with the day model added (Step 2).
 with open(TD3 / "traces-td3.csv", "w", encoding="utf-8", newline="") as f:
-    writer = csv.DictWriter(f, fieldnames=list(td1_rows[0].keys()))
+    writer = csv.DictWriter(f, fieldnames=list(td1_rows[0].keys()), lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
 
@@ -257,12 +257,12 @@ for withdrawn, out, out_questions in (
     for line in table:
         assert line["correct"] + line["incorrect"] + line["abstentions"] == N_QUESTIONS
     with open(TD3 / out, "w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=list(table[0].keys()))
+        writer = csv.DictWriter(f, fieldnames=list(table[0].keys()), lineterminator="\n")
         writer.writeheader()
         writer.writerows(table)
     # Outcome of each configuration on each question (evidence for every "x of 20").
     with open(TD3 / out_questions, "w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=["case_id", "reference"] + [c[0] for c in CONFIGURATIONS])
+        writer = csv.DictWriter(f, fieldnames=["case_id", "reference"] + [c[0] for c in CONFIGURATIONS], lineterminator="\n")
         writer.writeheader()
         writer.writerows(per_question[case] for case in cases)
     print(f"\n== td3/{out} ==")
