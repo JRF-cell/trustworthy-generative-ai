@@ -13,6 +13,13 @@ We reuse the TD1 and TD2 traces. No new model call was made.
 | [traces-td3.csv](traces-td3.csv) | our TD1 trace table with the 20 lines of the day model added (written by `build_tables.py`) |
 | [configuration-table.csv](configuration-table.csv) | Step 1: the configuration table on the data of the day |
 | [modified-case-table.csv](modified-case-table.csv) | Step 5: the same six lines with `openai/gpt-oss-120b` withdrawn |
+| [per-question-outcomes.csv](per-question-outcomes.csv), [modified-case-per-question.csv](modified-case-per-question.csv) | the outcome of each configuration on each question (written by `build_tables.py`) |
+| [decision.md](decision.md) | Step 2: outcomes, use case, total cost per question, recommendation |
+| [analysis.md](analysis.md) | Step 3: tipping point, 95 % interval, limits |
+| [slides.md](slides.md) | the three slides |
+| [review-A.md](review-A.md), [review-B.md](review-B.md), [review-C.md](review-C.md) | cross-review of the work of each pair |
+| [modified-case.md](modified-case.md) | Step 5: new table, new decision, difference explained |
+| [slide3-sources.md](slide3-sources.md) | Step 6: each figure of slide 3 linked to its evidence |
 
 ## Command
 

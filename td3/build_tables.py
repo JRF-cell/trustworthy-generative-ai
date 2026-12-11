@@ -6,6 +6,8 @@ Run from the repository root:
 Reads   td1/traces-td1.csv, td1/reference-td1.csv, td3/traces-day-model.csv, td3/day-prices.csv,
         the vote of td1/skeleton-multi-llm-en.py and the routing rule of td2/C-routing/atelier-routage.py.
 Writes  td3/traces-td3.csv              (TD1 traces + the 20 lines of the day model)
+        td3/per-question-outcomes.csv   (outcome of each configuration on each question, Step 1)
+        td3/modified-case-per-question.csv (same, modified case)
         td3/configuration-table.csv     (Step 1, data of the day)
         td3/modified-case-table.csv     (Step 5, openai/gpt-oss-120b withdrawn: HTTP 404)
 No network call.
@@ -127,24 +129,29 @@ def routed_members(case, withdrawn):
                 r["available"] = False
 
 
-def build_line(name, panel, k, withdrawn):
+def build_line(name, panel, k, withdrawn, per_question):
     calls, results = [], []
     for case in cases:
         if "routing rule" in name:
             members = routed_members(case, withdrawn)
             for m in members:
                 calls += calls_of(case, m, withdrawn)
-            results.append(outcome(proposal(case, members[-1], withdrawn).value, case)
-                           if members else "abstention")
+            value = proposal(case, members[-1], withdrawn).value if members else None
+            text = " then ".join(m[1] for m in members)
         else:
             for m in panel:
                 calls += calls_of(case, m, withdrawn)
             if k is None:
-                results.append(outcome(proposal(case, panel[0], withdrawn).value, case))
+                value = proposal(case, panel[0], withdrawn).value
+                text = ""
             else:
                 d = skeleton.Orchestrateur.vote_k_sur_n(
                     None, [proposal(case, m, withdrawn) for m in panel], k)
-                results.append(outcome(d["value"] if d["consensus"] else None, case))
+                value = d["value"] if d["consensus"] else None
+                text = f"votes: {d['votes']}"
+        results.append(outcome(value, case))
+        answer = "no answer" if value is None else f"{results[-1]} {value}"
+        per_question[case][name] = f"{answer} ({text})" if text else answer
 
     attempts = len(calls)
     access_failures = [c for c in calls if c["http_status"] in ("401", "404", "429")]
@@ -240,14 +247,22 @@ CONFIGURATIONS = [
     ("6. routing rule of TD2", [], None),
 ]
 
-for withdrawn, out in ((False, "configuration-table.csv"), (True, "modified-case-table.csv")):
-    table = [build_line(name, panel, k, withdrawn) for name, panel, k in CONFIGURATIONS]
+for withdrawn, out, out_questions in (
+        (False, "configuration-table.csv", "per-question-outcomes.csv"),
+        (True, "modified-case-table.csv", "modified-case-per-question.csv")):
+    per_question = {case: {"case_id": case, "reference": references[case]} for case in cases}
+    table = [build_line(name, panel, k, withdrawn, per_question) for name, panel, k in CONFIGURATIONS]
     for line in table:
         assert line["correct"] + line["incorrect"] + line["abstentions"] == N_QUESTIONS
     with open(TD3 / out, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(table[0].keys()))
         writer.writeheader()
         writer.writerows(table)
+    # Outcome of each configuration on each question (evidence for every "x of 20").
+    with open(TD3 / out_questions, "w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=["case_id", "reference"] + [c[0] for c in CONFIGURATIONS])
+        writer.writeheader()
+        writer.writerows(per_question[case] for case in cases)
     print(f"\n== td3/{out} ==")
     for t in table:
         print(f"{t['configuration']:45} {t['correct']:>2}/{t['incorrect']:>2}/{t['abstentions']:>2}"
