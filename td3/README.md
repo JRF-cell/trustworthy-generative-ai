@@ -16,7 +16,7 @@ We reuse the TD1 and TD2 traces. No new model call was made.
 | [per-question-outcomes.csv](per-question-outcomes.csv), [modified-case-per-question.csv](modified-case-per-question.csv) | the outcome of each configuration on each question (written by `build_tables.py`) |
 | [decision.md](decision.md) | Step 2: outcomes, use case, total cost per question, recommendation |
 | [analysis.md](analysis.md) | Step 3: tipping point, 95 % interval, limits |
-| [slides.md](slides.md) | the three slides |
+| [slides.md](slides.md), [slides.pdf](slides.pdf) | the three slides (text and PDF) |
 | [review-A.md](review-A.md), [review-B.md](review-B.md), [review-C.md](review-C.md) | cross-review of the work of each pair |
 | [modified-case.md](modified-case.md) | Step 5: new table, new decision, difference explained |
 | [slide3-sources.md](slide3-sources.md) | Step 6: each figure of slide 3 linked to its evidence |

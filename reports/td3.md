@@ -26,7 +26,7 @@ Command, from the root of the repository: `python3 td3/build_tables.py`. See [td
 | 1. Configuration table | 6 lines, two cost columns, coverage, outcomes | [configuration-table.csv](../td3/configuration-table.csv) |
 | 2. Outcomes and decision | figure shown to a customer, 200 USD per error, 2 USD per abstention; recommendation: 2-of-3 quorum of TD2 | [decision.md](../td3/decision.md) |
 | 3. Analysis | tipping point 19.70 USD per question, interval 0 % to 16.1 %, limits | [analysis.md](../td3/analysis.md) |
-| Slides | three slides | [slides.md](../td3/slides.md) |
+| Slides | three slides | [slides.md](../td3/slides.md), [slides.pdf](../td3/slides.pdf) |
 | Cross-review | one file per pair | [review-A.md](../td3/review-A.md), [review-B.md](../td3/review-B.md), [review-C.md](../td3/review-C.md) |
 | 5. Modified case | `gpt-oss-120b` withdrawn: new table, same recommendation, +0.69960141 USD per question | [modified-case.md](../td3/modified-case.md), [modified-case-table.csv](../td3/modified-case-table.csv) |
 | 6. Figures and evidence | one line per figure of slide 3 | [slide3-sources.md](../td3/slide3-sources.md) |
